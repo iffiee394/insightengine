@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+!config.example.env
+
+# Database & runtime data
+data/
+*.db
+*.sqlite
+*.sqlite3
+poll_worker.log
+*.log
+
+# IDE / OS
+.cursor/
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temp / scratch
+_patch_*.py
+_fix_*.py
+test.txt
+
+# Large local-only (keep docs stitch PNGs — they're reference assets)
+# Uncomment if repo size is a concern:
+# docs/stitch_screens/**/*.png
