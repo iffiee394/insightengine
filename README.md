@@ -5,8 +5,8 @@ YouTube playlist → timestamped AI insights. Dark dashboard built with Streamli
 ## Quick start
 
 ```powershell
-git clone <your-repo-url>
-cd CursorP1
+git clone https://github.com/iffiee394/insightengine.git
+cd insightengine
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
